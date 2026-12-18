@@ -14,6 +14,9 @@ body{overflow-x:clip}.hero::before{inset:0 -25px 0}.results-table{font-size:14px
 /* Use the supplied transparent logo without altering its pixels. The two
    viewports omit transparent margins (hero) or show its symbol (navigation). */
 .hero{padding-top:46px}
+.paper-venue{margin:12px 0 0;color:var(--purple-deep);font-family:var(--heading);font-size:23px;font-weight:750;line-height:1.25;letter-spacing:-.02em}
+.paper-venue+.authors{margin-top:23px}
+@media(max-width:760px){.paper-venue{margin-top:12px;font-size:20px}.paper-venue+.authors{margin-top:20px}}
 .hero-brand{display:block;position:relative;overflow:hidden;width:224px;aspect-ratio:1030 / 970;margin:0 auto 28px}
 .hero-brand img{position:absolute;max-width:none;width:121.747573%;height:auto;left:-10.194175%;top:-16.494845%}
 .brand-logo-icon{display:block;position:relative;overflow:hidden;flex:none;width:30px;aspect-ratio:680 / 775}
